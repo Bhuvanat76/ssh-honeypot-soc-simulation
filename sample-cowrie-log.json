@@ -1,0 +1,11 @@
+{"eventid":"cowrie.session.connect","src_ip":"x.x.x.x","src_port":47302,"dst_ip":"x.x.x.x","d
+st_port":22,"session":"8b55f1fe8bcd","protocol":"ssh","message":"New connection: x.x.x.x  
+(x.x.x.x) [session: abcde12345]","sensor":"Ubuntu","uuid":"","timestamp":"2026-01-13T06:49:10.304044Z"}
+
+{"eventid":"cowrie.client.version","version":"SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.14","message
+":"Remote SSH version: SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13.14","sensor":"Ubuntu","uuid":"","timestamp":"2026-01-13T06:49:10.304794Z","src_ip":"x.x.x.x","
+session":"abcde1234","protocol":"ssh"}
+
+{"eventid":"cowrie.session.closed","duration":"95.5","message":"Connection lost after 95.5 seconds","sensor":"Ubuntu","uuid":"2f1ed219-f04b-11f0-aeda-0800279f8040","timestamp":"2026-01-13T06:50:45.777869Z","src_ip":"x.x.x.x","session":"abcde12345","protocol":"ssh"}
+
+{"eventid":"cowrie.login.failed","username":"test","password":"password","message":"login attempt [test/password] failed","sensor":"Ubuntu","uuid":"2f1ed219-f04b-11f0-aeda-0800279f8040","timestamp":"2026-01-13T06:50:09.919403Z","src_ip":"x.x.x.x","session":"abcde12345","protocol":"ssh"}
